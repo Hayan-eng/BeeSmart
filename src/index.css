@@ -1,0 +1,61 @@
+/* @import url('https://googleapis.com'); */
+
+body {
+  margin: 0;
+    /* font-family: 'Fuzzy Bubbles', sans-serif; */
+}
+
+.btn {
+  transition: transform 0.1s ease;
+}
+.btn:active {
+  transform: scale(0.97);
+}
+
+img {
+  transition: all 0.2s ease;
+}
+img:hover {
+  transform: scale(1.05);
+}
+
+.game-board-card {
+  transition: all 0.3s ease;
+}
+
+.game-board-card:hover {
+  background-color: rgba(255, 248, 225, 0.95) !important; /* يزيد الشفافية */
+  border-color: #FF9F1C !important;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.3) !important;
+  transform: scale(1.01);
+}
+
+@keyframes shake {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  15% {
+    transform: translate(-12px, -8px) rotate(-15deg);
+  }
+  30% {
+    transform: translate(12px, 5px) rotate(15deg);
+  }
+  45% {
+    transform: translate(-10px, -3px) rotate(-12deg);
+  }
+  60% {
+    transform: translate(10px, 3px) rotate(12deg);
+  }
+  75% {
+    transform: translate(-5px, -2px) rotate(-8deg);
+  }
+  90% {
+    transform: translate(5px, 2px) rotate(8deg);
+  }
+  100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+}
+.bee-animate {
+ animation: 'shake 0.9s ease-in-out 0s 6'
+}

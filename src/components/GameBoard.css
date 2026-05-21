@@ -1,0 +1,65 @@
+/* src/components/GameBoard.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.game-background {
+  background: linear-gradient(135deg, #6dd5fa, #2980b9);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Comic Neue', 'Comic Sans MS', cursive;
+  padding: 20px;
+}
+
+.game-card {
+  background: #fffef7;
+  border-radius: 60px;
+  border: 6px solid #f4b942;
+  box-shadow: 0 20px 30px rgba(0, 0, 0, 0.2);
+  padding: 30px 25px;
+  width: 100%;
+  max-width: 700px;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.game-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 25px 40px rgba(0, 0, 0, 0.25);
+}
+
+.section-header {
+  background: #f9d56e;
+  display: inline-block;
+  padding: 8px 30px;
+  border-radius: 40px;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #a5550e;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 0 #c97e1a;
+  text-align: center;
+}
+
+.deco-cloud {
+  position: absolute;
+  top: -25px;
+  left: -25px;
+  width: 80px;
+  opacity: 0.8;
+}
+
+.deco-star {
+  position: absolute;
+  bottom: -20px;
+  right: -20px;
+  width: 60px;
+  opacity: 0.8;
+}
+
+/* إبقاء باقي التنسيقات التي تريدها لمكونات الأسئلة */
